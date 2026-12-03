@@ -3,6 +3,10 @@
 ![](https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif)
 
 
+<img width="1200" height="440" alt="4bit" src="https://github.com/user-attachments/assets/91d480a3-ee2e-40a2-8519-75ca1c8dd060" />
+
+#### My first computer ↑
+
 ## 🧠 Interests  
 - 🖥️ Pocket computers & retro hardware  
 - 🔧 Arduino, ESP32, and embedded systems  
