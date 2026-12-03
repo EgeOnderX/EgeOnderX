@@ -49,10 +49,10 @@ Why? Because of my *unnaturally* **VERY** white skin.
 <table>
   <tr>
     <td align="left">
-      <img src="https://github-readme-stats.vercel.app/api?username=EgeOnderX&show_icons=true&theme=radical" width="400px"/>
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=EgeOnderX&theme=radical" width="400px"/>
     </td>
     <td align="right">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=EgeOnderX&layout=compact&theme=radical" width="400px"/>
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=EgeOnderX&theme=radical" width="400px"/>
     </td>
   </tr>
   <tr>
@@ -60,6 +60,7 @@ Why? Because of my *unnaturally* **VERY** white skin.
       <img src="https://streak-stats.demolab.com/?user=EgeOnderX&theme=radical" width="400px"/>
     </td>
     <td align="right">
+      <img src="https://github-profile-trophy.vercel.app/?username=EgeOnderX&theme=radical&column=3&row=2&no-bg=true" width="400px"/>
     </td>
   </tr>
 </table>
